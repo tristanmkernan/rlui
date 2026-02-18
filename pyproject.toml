@@ -1,0 +1,26 @@
+[project]
+name = "rlui"
+version = "0.1.0"
+description = "Rate limit user interface"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "textual>=8.0.0",
+    "typer>=0.24.0",
+]
+
+[project.scripts]
+rlui = "rlui.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "black>=26.1.0",
+]
